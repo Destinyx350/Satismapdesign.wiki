@@ -6,6 +6,8 @@
 - [[Several Factories]]
 - [[Game Stages]]
 - [[Power Plant]]
+- [[Hard Drives Somersloops and Shards]]
+- [[Collectibles]]
 - [[Blueprint Viewer]]
 - [[Map Overlay and Nodes]]
 - [[Importing Nodes]]

@@ -52,11 +52,32 @@ Node 20 or newer, no dependencies. The suites cover:
 | `js/bpviewer.js` | Blueprint viewer: .sbp objects into pictures, parts and cost |
 | `js/progress.js` | How much of a plan is built in the player's save |
 | `js/stages.js` | Game-stage planner: Space Elevator phases and milestones |
+| `js/harddrives.js` | Hard drive priority list: ranks the alternates you don't have by what each saves |
+| `js/boosts.js` | Somersloops (amplified machines through the solver) and Power Shards |
+| `js/collectibles.js` | Collectible kinds, what a save has collected, nearest ones left |
+| `js/export.js` | Bill of materials as CSV and the printable build sheet |
 | `js/kitview.js` | Rail kit pictures: 3D, top view, cross-section |
 | `js/savefile.js` | Reads a save into a summary: mined nodes, factories, railways, stations, unlocks |
 | `js/saveworker.js` | Web worker that parses a save off the main thread |
 | `js/icons.js` | Item and building pictures, with drawn fallbacks |
-| `js/app.js` | UI state, persistence, import and export |
+| `js/app.js` | Start-up, persistence, inputs and targets, several factories, design, summary, import |
+| `js/ui/ctx.js` | Shared page state: `state` (saved settings) and `S` (everything else that changes: game data, the map, the current plan) |
+| `js/ui/world.js` | World mining screen and node selection |
+| `js/ui/kit.js` | Rail kit page and junction guides |
+| `js/ui/powerpanel.js` | Power plant panel (one factory or one grid) |
+| `js/ui/hdpanel.js` | Hard drive priority list in the Summary |
+| `js/ui/boostpanel.js` | Somersloops and Power Shards panel |
+| `js/ui/history.js` | Undo and redo |
+| `js/ui/viewer.js` | Blueprint viewer page |
+| `js/ui/progresspanel.js` | Progress from your save |
+| `js/ui/stagepanel.js` | Next game stage panel |
+| `js/ui/logistics.js` | Transport tab and build guide |
+| `js/ui/blueprints.js` | Platform tab and blueprint downloads |
+| `js/ui/advisor.js` | AI advisor tab |
+| `js/ui/mapclick.js` | Map tools, clicks, hovers and tooltips |
+| `js/ui/popup.js` | Map cards and their actions |
+| `js/ui/save.js` | Loading a save |
+| `js/ui/mapstyle.js` | Map search, style, legend and the Nodes tab |
 | `js/vendor/anthropic-sdk.mjs` | Official Anthropic SDK bundled for browsers |
 
 State is saved in `localStorage`. Share links encode the plan in the URL hash.

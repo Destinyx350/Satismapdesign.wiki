@@ -14,6 +14,9 @@ Satismapdesign plans a Satisfactory 1.2 factory from start to finish. You say wh
 - [[Logistics Build Guide]]: stations, names, platforms, belts, pipes and pumps, step by step
 - [[Blueprints]]: real blueprint files (machines, belts, pipes, stations) and a 1:1 placement plan
 - [[World Mining]]: every ore and oil node on the map to one hub, by train and/or drone
+- [[Power Plant]]: coal, fuel, nuclear or geothermal, for one factory or one grid for everything
+- [[Hard Drives Somersloops and Shards]]: which alternate to pick, where Somersloops and Power Shards help most
+- [[Collectibles]]: Somersloops, Mercer Spheres, crash sites and power slugs on the map, and what your save has collected
 - [[Platform Layout]]: how machines are arranged on floors
 - [[AI Advisor]]: what Claude does and how your API key is handled
 - [[Items and Machines]]: the reference pages and what "maxed out" means

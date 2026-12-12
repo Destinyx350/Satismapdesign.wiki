@@ -88,3 +88,11 @@ Power totals include factory machines plus miners and extractors at their clocks
 | Belt or pipe segment | 56 m at most |
 | Conveyor lift | 48 m at most |
 | Factory floors | 16 m apart |
+
+## Geothermal, grids, Somersloops and shards
+
+- Geothermal Generator: about 100, 200 and 400 MW on average on impure, normal and pure geysers (it swings between half and 1.5 times that).
+- World mining on one grid: Train Station and Freight Platform 50 MW each, Drone Port 100 MW, locomotive 75 MW on average (25 MW standing, up to 110 MW moving), miners by clock as everywhere else. Railways carry power, so the hub powers the rail network.
+- Somersloops: all slots filled doubles output from the same input; power × 4. Slots: Constructor, Smelter 1; Assembler, Foundry, Refinery, Converter 2; Manufacturer, Blender, Particle Accelerator, Quantum Encoder 4.
+- Power Shards: 1 shard per +50% clock, up to 250% with 3. Power rises with clock to the power 1.321929.
+- Power slugs make Power Shards in a Constructor: blue 1, yellow 2, purple 5.

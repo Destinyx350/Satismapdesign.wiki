@@ -30,7 +30,11 @@ It keeps recipes made in production machines, records each recipe's machine, inp
 
 ## Resource nodes
 
-`data/world-nodes.json` lists every vanilla resource node (459) and the oil and nitrogen resource-well satellites (63), in metres. It is built by `scripts/build_nodes.py` from `third_party/rockfactory-world-resource-nodes.json`, which comes from [rockfactory/satisfactory-logistics](https://github.com/rockfactory/satisfactory-logistics) (MIT, extracted from the game's level data). Water wells and geysers are left out.
+`data/world-nodes.json` lists every vanilla resource node (459) and the oil and nitrogen resource-well satellites (63), in metres. It is built by `scripts/build_nodes.py` from `third_party/rockfactory-world-resource-nodes.json`, which comes from [rockfactory/satisfactory-logistics](https://github.com/rockfactory/satisfactory-logistics) (MIT, extracted from the game's level data). Water wells are left out. The same script writes the 31 geysers to `data/geysers.json`, for geothermal power.
+
+## Collectibles
+
+`data/collectibles.json` lists every Somersloop (106), Mercer Sphere (298), crash site with a hard drive (118) and power slug (596 blue, 389 yellow, 257 purple), in metres, with the actor name a save lists once it is collected. It is built by `scripts/build_collectibles.py` from `third_party/rockfactory-world-collectibles.json`, from the same rockfactory project (MIT).
 
 ## Pictures
 

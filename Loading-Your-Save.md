@@ -22,6 +22,8 @@ To track a factory you have already started, click it on the map (your save's fa
 
 The **Next game stage** panel also reads your save: see [[Game Stages]].
 
+It also reads what you have collected: the Somersloops, Mercer Spheres, crash sites and power slugs on the map grey out the ones you have (see [[Collectibles]]), and the Somersloops and Power Shards panel starts from them (see [[Hard Drives Somersloops and Shards]]). A save loaded before this was added needs loading again for that.
+
 ## How to load it
 
 1. In the left panel, under **Your save**, press **Load my save (.sav)**.

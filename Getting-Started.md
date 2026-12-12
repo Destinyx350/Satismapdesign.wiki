@@ -22,3 +22,5 @@ You now get:
 - Want to place the factory yourself? Use **Place factory** and click the map. *Let the planner place it* in the Summary switches back.
 - Click **Use** next to any transport option to override the pick. The map updates straight away.
 - **Copy share link** puts your whole plan, nodes included, into a link.
+- **Print build sheet** (in the Summary) opens a plain page with every machine, raw resource, logistics and power step, the bill of materials and the parts to craft, with tick boxes; print it or save it as PDF. **Bill of materials (CSV)** downloads the same lists for a spreadsheet.
+- **Undo and redo**: the arrows at the top (or Ctrl+Z and Ctrl+Y, outside text fields) step back and forth through your changes: targets, recipes, nodes, factories, world-mining choices and the power plant. Map style and open panels are not part of it.
